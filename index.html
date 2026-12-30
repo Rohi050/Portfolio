@@ -3,21 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rohini Gnanasekar | Senior Software Architect</title>
+<title>Rohini Gnanasekar | Senior Full-Stack & Mobile Software Engineer</title>
 
 <style>
-    /* VARIABLES FOR VIBRANT THEME */
     :root {
-        --primary: #6366f1; /* Indigo */
-        --secondary: #ec4899; /* Pink */
-        --accent: #f59e0b; /* Orange */
-        --bg: #f8fafc; /* Very light slate */
+        --primary: #6366f1;
+        --secondary: #ec4899;
+        --accent: #f59e0b;
+        --bg: #f8fafc;
         --text-main: #334155;
         --text-muted: #64748b;
         --white: #ffffff;
     }
 
-    /* GLOBAL */
     * {
         box-sizing: border-box;
         margin: 0;
@@ -34,7 +32,6 @@
         background-attachment: fixed;
     }
 
-    /* TYPOGRAPHY */
     h2 {
         font-size: 24px;
         margin-bottom: 20px;
@@ -46,13 +43,12 @@
         letter-spacing: -0.5px;
     }
 
-    /* HEADER */
     header {
         background: linear-gradient(135deg, var(--primary), var(--secondary), var(--accent));
         background-size: 200% 200%;
         animation: gradientBG 8s ease infinite;
         color: var(--white);
-        padding: 60px 20px;
+        padding: 55px 20px;
         text-align: center;
         border-bottom-left-radius: 40px;
         border-bottom-right-radius: 40px;
@@ -68,7 +64,7 @@
     header h1 {
         font-size: 36px;
         margin-bottom: 8px;
-        letter-spacing: 1px;
+        letter-spacing: 0.5px;
         font-weight: 800;
     }
 
@@ -87,10 +83,9 @@
         margin-top: 12px !important;
         backdrop-filter: blur(5px);
         font-weight: 600;
-        letter-spacing: 0.5px;
+        letter-spacing: 0.3px;
     }
 
-    /* BUTTONS */
     .btn {
         display: inline-block;
         margin-top: 25px;
@@ -111,14 +106,12 @@
         color: var(--secondary);
     }
 
-    /* LAYOUT CONTAINERS */
     .container {
         max-width: 1100px;
         margin: 0 auto;
         padding: 40px 20px;
     }
 
-    /* SPLIT SECTION */
     .split-section {
         display: flex;
         flex-wrap: wrap;
@@ -127,7 +120,7 @@
     }
 
     .about-box, .services-box {
-        flex: 1 1 350px;
+        flex: 1 1 320px;
         background: var(--white);
         padding: 30px;
         border-radius: 20px;
@@ -135,36 +128,55 @@
         border: 1px solid rgba(255,255,255,0.5);
     }
 
+    .stack-group-title {
+        font-size: 11px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        color: var(--text-muted);
+        margin: 14px 0 8px 0;
+    }
+
+    .service-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
     .tag {
         background: linear-gradient(135deg, rgba(99,102,241,0.08), rgba(236,72,153,0.08));
         color: var(--primary);
-        padding: 8px 16px;
+        padding: 7px 14px;
         border-radius: 10px;
-        font-size: 14px;
+        font-size: 13px;
         font-weight: 700;
-        border: 1px solid rgba(99,102,241,0.15);
-        transition: 0.3s;
+        border: 1px solid rgba(99,102,241,0.18);
     }
 
-    /* GRID FOR SOLUTIONS & FEATURED */
+    .tag.secondary-exp {
+        background: #f8fafc;
+        color: var(--text-main);
+        border: 1px solid #cbd5e1;
+    }
+
     .grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
         gap: 20px;
         margin-bottom: 50px;
     }
 
-.card {
-    background: var(--white);
-    padding: 25px; /* Ensure this is present for uniform left/right card spacing */
-    border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
-    transition: all 0.3s ease;
-    border-top: 4px solid transparent;
-    position: relative;
-    display: flex;
-    flex-direction: column;
-}
+    .card {
+        background: var(--white);
+        padding: 25px;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        transition: all 0.3s ease;
+        border-top: 4px solid transparent;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+    }
 
     .card.clickable:hover {
         transform: translateY(-5px);
@@ -172,7 +184,6 @@
         box-shadow: 0 15px 35px rgba(99, 102, 241, 0.15);
     }
 
-    /* Colorful Card Borders */
     .card:nth-child(6n+1) { border-top-color: #3b82f6; }
     .card:nth-child(6n+2) { border-top-color: #8b5cf6; }
     .card:nth-child(6n+3) { border-top-color: #ec4899; }
@@ -180,41 +191,122 @@
     .card:nth-child(6n+5) { border-top-color: #10b981; }
     .card:nth-child(6n+6) { border-top-color: #06b6d4; }
 
+    .card h3 {
+        font-size: 18px;
+        margin-bottom: 10px;
+        color: #1e293b;
+    }
+
+    .card p {
+        font-size: 14px;
+        color: var(--text-main);
+        margin-bottom: 12px;
+    }
+
     .project-thumb {
         width: 100%;
-        height: 160px;
+        height: 165px;
         object-fit: cover;
         border-radius: 10px;
         margin-bottom: 15px;
+        border: 1px solid #e2e8f0;
     }
 
-    .icon-placeholder {
+    .nda-arch-box {
         width: 100%;
-        height: 160px;
-        background: #f1f5f9;
+        height: 165px;
+        background: linear-gradient(135deg, #0f172a, #1e293b);
         border-radius: 10px;
         margin-bottom: 15px;
+        padding: 16px;
+        color: #e2e8f0;
         display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 50px;
-        color: #cbd5e1;
+        flex-direction: column;
+        justify-content: space-between;
+        border: 1px solid #334155;
     }
 
-    /* PROCESS TIMELINE */
+    .nda-badge {
+        align-self: flex-start;
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        background: rgba(99, 102, 241, 0.25);
+        color: #a5b4fc;
+        padding: 3px 9px;
+        border-radius: 4px;
+        border: 1px solid rgba(165, 180, 252, 0.3);
+    }
+
+    .nda-badge.dev {
+        background: rgba(245, 158, 11, 0.22);
+        color: #fcd34d;
+        border-color: rgba(252, 211, 77, 0.35);
+    }
+
+    .nda-flow {
+        font-size: 12px;
+        color: #cbd5e1;
+        line-height: 1.5;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .tech-stack-footer {
+        margin-top: auto;
+        padding-top: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: flex-start;
+    }
+
+    .tech-pill {
+        font-size: 10px;
+        font-weight: 700;
+        color: var(--primary);
+        background: transparent;
+        border: 1px solid var(--primary);
+        padding: 4px 10px;
+        border-radius: 4px;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        display: inline-flex;
+        align-items: center;
+        white-space: nowrap;
+    }
+
+    .tech-pill.alt {
+        color: var(--secondary);
+        border: 1px solid var(--secondary);
+    }
+
+    .privacy-notice {
+        font-size: 13px;
+        color: var(--text-muted);
+        background: #f1f5f9;
+        padding: 12px 20px;
+        border-radius: 10px;
+        margin-bottom: 25px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border: 1px solid #e2e8f0;
+    }
+
     .process-container {
         display: flex;
         flex-wrap: wrap;
-        gap: 15px;
+        gap: 14px;
         justify-content: center;
         margin: 20px 0 50px 0;
     }
 
     .process-step {
         background: var(--white);
-        padding: 10px 20px;
+        padding: 10px 18px;
         border-radius: 30px;
-        font-size: 15px;
+        font-size: 14px;
         font-weight: 700;
         color: var(--text-main);
         box-shadow: 0 4px 15px rgba(0,0,0,0.04);
@@ -236,19 +328,19 @@
         font-weight: bold;
     }
 
-    /* MODAL / CAROUSEL */
-    #gallery-modal {
+    /* MODALS (SCREENSHOT GALLERY + ARCHITECTURE CASE STUDY) */
+    #gallery-modal, #case-modal {
         display: none;
         position: fixed;
         inset: 0;
         z-index: 999;
-        background: rgba(15, 23, 42, 0.95);
+        background: rgba(15, 23, 42, 0.94);
         flex-direction: column;
         align-items: center;
         justify-content: center;
         padding: 20px;
     }
-    
+
     .modal-content {
         position: relative;
         width: 100%;
@@ -256,33 +348,50 @@
         display: flex;
         align-items: center;
         justify-content: center;
+        gap: 12px;
     }
 
     .carousel-img {
         display: none;
-        max-height: 80vh;
+        max-height: 75vh;
         max-width: 100%;
         border-radius: 15px;
         box-shadow: 0 20px 50px rgba(0,0,0,0.5);
     }
-    
+
     .carousel-img.active { display: block; }
 
     .nav-btn {
-        background: rgba(255,255,255,0.1);
+        background: rgba(255,255,255,0.12);
         color: white;
         border: none;
-        width: 50px;
-        height: 50px;
+        width: 46px;
+        height: 46px;
         border-radius: 50%;
         cursor: pointer;
-        font-size: 20px;
+        font-size: 18px;
         transition: 0.3s;
+        flex-shrink: 0;
     }
-    
+
     .nav-btn:hover { background: var(--primary); }
 
-    /* CONTACT SECTION */
+    .case-box {
+        background: #ffffff;
+        color: var(--text-main);
+        max-width: 720px;
+        width: 100%;
+        border-radius: 20px;
+        padding: 32px;
+        box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+        max-height: 85vh;
+        overflow-y: auto;
+    }
+
+    .case-box h3 { font-size: 22px; color: #0f172a; margin-bottom: 10px; }
+    .case-box ul { padding-left: 20px; margin: 12px 0 18px; }
+    .case-box li { margin-bottom: 8px; font-size: 14px; }
+
     .contact-wrapper {
         display: flex;
         flex-wrap: wrap;
@@ -293,69 +402,62 @@
         box-shadow: 0 15px 40px rgba(0,0,0,0.05);
     }
 
-    .contact-info { flex: 1 1 300px; }
-    .contact-form { flex: 1 1 400px; }
+    .contact-info { flex: 1 1 280px; }
+    .contact-form { flex: 1 1 360px; }
 
-    input, textarea { width: 100%; padding: 15px; border: 2px solid #e2e8f0; border-radius: 10px; margin-bottom: 15px; font-family: inherit; font-size: 15px; }
-    button[type="submit"] { background: linear-gradient(90deg, var(--primary), var(--secondary)); color: white; padding: 15px; border: none; border-radius: 10px; font-weight: bold; width: 100%; cursor: pointer; transition: 0.3s; }
+    .form-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
 
-    .whatsapp-btn { position: fixed; bottom: 30px; right: 30px; background: #25D366; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; z-index: 100; box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+    .form-row input {
+        flex: 1 1 180px;
+    }
 
-    .service-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px; /* This adds the gap between tags */
-    margin-top: 15px;
-}
+    input, textarea {
+        width: 100%;
+        padding: 15px;
+        border: 2px solid #e2e8f0;
+        border-radius: 10px;
+        margin-bottom: 15px;
+        font-family: inherit;
+        font-size: 15px;
+    }
 
-/* Container alignment fix */
-.tech-stack-footer {
-    margin-top: auto; 
-    padding-top: 15px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    justify-content: flex-start; /* Ensures left alignment */
-}
+    button[type="submit"] {
+        background: linear-gradient(90deg, var(--primary), var(--secondary));
+        color: white;
+        padding: 15px;
+        border: none;
+        border-radius: 10px;
+        font-weight: bold;
+        width: 100%;
+        cursor: pointer;
+        transition: 0.3s;
+    }
 
-/* Restored uniform padding for boxes */
-.tech-pill {
-    font-size: 9px;
-    font-weight: 700;
-    color: var(--primary);
-    background: transparent;
-    border: 1px solid var(--primary);
-    /* Uniform internal padding: 4px top/bottom, 12px left/right */
-    padding: 4px 12px; 
-    border-radius: 4px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    display: inline-flex;
-    align-items: center;
-    white-space: nowrap;
-}
+    footer {
+        text-align: center;
+        padding: 30px 20px;
+        color: var(--text-muted);
+        font-size: 14px;
+    }
 
-/* Pink border version padding uniformity */
-.tech-pill.alt {
-    color: var(--secondary);
-    border: 1px solid var(--secondary);
-    padding: 4px 12px; 
-}
-
-/* Privacy/Confidentiality Notice Styling */
-.privacy-notice {
-    font-size: 13px;
-    color: var(--text-muted);
-    background: #f1f5f9;
-    padding: 10px 20px;
-    border-radius: 10px;
-    margin-bottom: 25px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    border: 1px solid #e2e8f0;
-}
-
+    .whatsapp-btn {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background: #25D366;
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 100;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -364,206 +466,201 @@
 
 <header>
     <h1>Rohini Gnanasekar</h1>
-    <p>Senior Full-Stack Developer</p>
-    <div class="subtitle">Digitizing Retailers, Stores & SMEs in Kuwait</div><br>
-    <a href="#contact" class="btn">Get a Free Consultation</a>
+    <p>Senior Full-Stack &amp; Mobile Software Engineer (9+ Years)</p>
+    <div class="subtitle">Flutter • Python FastAPI • C# .NET • KNET Payments, POS &amp; Enterprise Systems</div><br>
+    <a href="#projects" class="btn">View Delivered Work &amp; Active Builds</a>
 </header>
 
 <div class="container">
-    
-    <!-- EXECUTIVE PROFILE -->
+
+    <!-- PROFILE & TECH STACK -->
     <div class="split-section">
         <div class="about-box">
-            <h2>👤 Executive Profile</h2>
-            <p>I am a Senior Full-Stack Software Architect with <strong>9+ years of industry experience</strong>. I specialize in engineered high-uptime systems using a hybrid <strong>MSSQL Cloud & SQLite Local</strong> architecture, bridging complex FinTech backends with high-performance Flutter interfaces.</p>
+            <h2>👤 Engineering Profile</h2>
+            <p>Senior Full-Stack &amp; Mobile Software Architect with <strong>9+ years of industry experience</strong> building high-uptime systems across Kuwait and India. Deep expertise in <strong>Flutter</strong>, <strong>Python (FastAPI)</strong>, and <strong>C# .NET Core APIs</strong>—supported by hands-on project delivery in <strong>Node.js</strong>, <strong>React Native</strong>, <strong>REST &amp; GraphQL</strong>, and both relational and non-relational databases.</p>
         </div>
+
         <div class="services-box">
-            <h2>💻 Enterprise Technologies</h2>
+            <h2>💻 Technical Stack</h2>
+            <div class="stack-group-title">Core Production Expertise</div>
             <div class="service-tags">
-                <div class="tag">💳 K-Net / Native SDKs</div>
-                <div class="tag">📱 Flutter / Native iOS & Android</div>
-                <div class="tag">🐍 Python / FastAPI / AI Engineer</div>
-                <div class="tag">☁️ .NET Core / MSSQL</div>
-                <div class="tag">☁️ Spring Boot Java / MSSQL</div>
+                <div class="tag">📱 Flutter (iOS &amp; Android)</div>
+                <div class="tag">🐍 Python / FastAPI</div>
+                <div class="tag">☁️ C# .NET Core API</div>
+                <div class="tag">☕ Spring Boot (Java)</div>
+                <div class="tag">🗄️ MSSQL / PostgreSQL / SQLite</div>
+                <div class="tag">💳 KNET / Visa / EMV</div>
+            </div>
+
+            <div class="stack-group-title">Additional Project Experience</div>
+            <div class="service-tags">
+                <div class="tag secondary-exp">🟢 Node.js (Select Projects)</div>
+                <div class="tag secondary-exp">⚛️ React Native (Select Projects)</div>
+                <div class="tag secondary-exp">🔗 REST API &amp; GraphQL</div>
+                <div class="tag secondary-exp">🍃 Non-Relational DBs (NoSQL)</div>
+                <div class="tag secondary-exp">🌐 HTML5 / CSS3 / JS</div>
             </div>
         </div>
     </div>
 
-    <!-- FEATURED PROJECTS (GRID WITH CAROUSEL) -->
-    <section>
-         <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap;">
-            <h2>🚀 Featured Projects</h2>
-        </div>
-                <!-- Confidentiality Disclaimer -->
+    <!-- DELIVERED SYSTEMS & ACTIVE DEVELOPMENT -->
+    <section id="projects">
+        <h2>🚀 Delivered Systems &amp; Active Development</h2>
+
         <div class="privacy-notice">
             <i class="fas fa-user-shield" style="color: var(--primary);"></i>
-            <span><strong>Confidentiality Note:</strong> To respect project licensing and privacy agreements, certain screenshots have been intentionally blurred or anonymized.</span>
+            <span><strong>Confidentiality Note:</strong> Screenshots below are from delivered systems with client branding blurred for licensing/privacy compliance. Active development and NDA projects are presented via architecture summaries.</span>
         </div>
+
         <div class="grid">
-    <!-- Project 1 -->
-    <div class="card clickable" onclick="openGallery('payment')">
-        <img src="payment_manual.png" class="project-thumb">
-        <h3>💳 Native Payment Integration</h3>
-        <p>Native Android SDK integration for KNET/Visa terminals into Flutter POS. Ensured EMV compliance and secure transaction flows.</p>
-        <small style="color:var(--primary); font-weight:bold;">View Screenshots →</small>
-        
-        <div class="tech-stack-footer">
-            <span class="tech-pill">Flutter</span>
-            <span class="tech-pill">Android SDK</span>
-            <span class="tech-pill">KNET</span>
-            <span class="tech-pill">EMV</span>
-        </div>
-    </div>
-
-    <!-- Project 2 -->
-    <div class="card clickable" onclick="openGallery('analytics')">
-        <img src="analytics_dashboard.png" class="project-thumb">
-        <h3>📈 AI Analytics Dashboard</h3>
-        <p>Real-time visual BI dashboard built with Python (FastAPI) and AI integration. Aggregates regional sales data with custom JS frontend.</p>
-        <small style="color:var(--primary); font-weight:bold;">View Screenshots →</small>
-        
-        <div class="tech-stack-footer">
-            <span class="tech-pill alt">Python</span>
-            <span class="tech-pill alt">FastAPI</span>
-            <span class="tech-pill alt">AI Assisted</span>
-            <span class="tech-pill alt">JS/HTML</span>
-        </div>
-    </div>
-
-    <!-- Project 3 -->
-    <div class="card clickable" onclick="openGallery('pos')">
-        <img src="pos_kudu.png" class="project-thumb">
-        <h3>🖥️ Self-Service Kiosk POS</h3>
-        <p>Unified Kiosk ecosystem built with Flutter. Orchestrates real-time inventory and billing using a resilient hybrid SQL architecture.</p>
-        <small style="color:var(--primary); font-weight:bold;">View Screenshots →</small>
-        
-        <div class="tech-stack-footer">
-            <span class="tech-pill">Flutter</span>
-            <span class="tech-pill">.NET Core</span>
-            <span class="tech-pill">MSSQL</span>
-            <span class="tech-pill">SQLite</span>
-        </div>
-    </div>
-
-    <!-- Project 4 -->
-    <div class="card clickable" onclick="openGallery('gym')">
-        <img src="gym_flex.png" class="project-thumb">
-        <h3>🏋️ Gym Management ERP</h3>
-        <p>Enterprise platform for gym chains. Features Flutter-based mobile interfaces with MSSQL backend for scheduling and billing.</p>
-        <small style="color:var(--primary); font-weight:bold;">View Screenshots →</small>
-        
-        <div class="tech-stack-footer">
-            <span class="tech-pill">Flutter</span>
-            <span class="tech-pill">MSSQL</span>
-        </div>
-    </div>
-
-    <!-- Project 5 -->
-    <div class="card">
-        <div class="icon-placeholder"><i class="fas fa-sync-alt"></i></div>
-        <h3>🤝 Mobile CRM & Sync</h3>
-        <p>Kotlin/SQLite synchronization for field agents. Resilient applications that securely auto-sync when internet is restored.</p>
-        
-        <div class="tech-stack-footer">
-            <span class="tech-pill alt">Kotlin</span>
-            <span class="tech-pill alt">SQLite</span>
-            <span class="tech-pill alt">Offline Sync</span>
-        </div>
-    </div>
-
-    <!-- Project 6 -->
-    <div class="card">
-        <div class="icon-placeholder"><i class="fas fa-shopping-cart"></i></div>
-        <h3>🛍️ Full-Stack E-commerce</h3>
-        <p>Scalable e-commerce powered by Spring Boot and Flutter. Advanced cart, payment gateway, and inventory tracking modules.</p>
-        
-        <div class="tech-stack-footer">
-            <span class="tech-pill">Spring Boot</span>
-            <span class="tech-pill">Flutter</span>
-            <span class="tech-pill">MSSQL</span>
-        </div>
-    </div>
-</div>
-    </section>
-
-    <!-- FULL 11 PURPOSE-BUILT SOLUTIONS LIST -->
-    <section>
-        <h2>💡 Purpose-Built Solutions</h2>
-        <div class="grid">
-            <div class="card">
-                <h3>👗 Retail & Textile Software</h3>
-                <p>Manage complex size/color matrices, fabrics, and barcode scanning perfectly tailored for clothing and retail networks.</p>
-            </div>
-            
-            <div class="card">
-                <h3>🛒 Next-Gen POS Systems</h3>
-                <p>Lightning-fast cash registers, seamless multi-branch data sync, and localized Kuwaiti payment gateway integrations.</p>
-            </div>
-            
-            <div class="card">
-                <h3>📦 Smart Inventory Management</h3>
-                <p>Live stock tracking across warehouses. Set automated low-stock alerts so you never run out of your best-selling items.</p>
-            </div>
-            
-            <div class="card">
-                <h3>🛍️ Custom E-Commerce Platforms</h3>
-                <p>Own your online store outright. Stop paying exorbitant commissions to third-party delivery apps and sell directly.</p>
-            </div>
-            
-            <div class="card">
-                <h3>📲 Custom Mobile Applications</h3>
-                <p>Engage your customers with beautifully branded iOS & Android applications featuring loyalty programs and push marketing.</p>
-            </div>
-            
-            <div class="card">
-                <h3>🌐 Secure Web Portals</h3>
-                <p>Tailored web platforms designed for high-level client interactions, vendor management, or internal team collaboration.</p>
+            <!-- Project 1: Real Blurred Screenshot -->
+            <div class="card clickable" onclick="openGallery('payment')">
+                <img src="payment_manual.png" class="project-thumb" alt="Native Payment Integration">
+                <h3>💳 Native KNET / Visa Payment Integration</h3>
+                <p>Integrated native Android payment SDKs for KNET &amp; Visa terminals into Flutter POS applications, ensuring EMV compliance, transaction status handling, and reconciliation.</p>
+                <small style="color:var(--primary); font-weight:bold;">View Screenshots →</small>
+                <div class="tech-stack-footer">
+                    <span class="tech-pill">Flutter</span>
+                    <span class="tech-pill">Android SDK</span>
+                    <span class="tech-pill">KNET / Visa</span>
+                    <span class="tech-pill">EMV</span>
+                </div>
             </div>
 
-            <div class="card">
-                <h3>🤝 CRM & ERP Ecosystems</h3>
-                <p>Track detailed client purchase history, manage complex store credits, and automate WhatsApp or SMS retention marketing.</p>
-            </div>
-            
-            <div class="card">
-                <h3>📅 Booking & Salon Management</h3>
-                <p>Perfect for salons, clinics, and service industries. Flawlessly manage staff schedules, resources, and client appointments.</p>
-            </div>
-            
-            <div class="card">
-                <h3>📈 Executive Dashboards</h3>
-                <p>Real-time data visualization and crucial KPIs delivered straight to your phone for rapid executive decision-making.</p>
+            <!-- Project 2: Real Blurred Screenshots -->
+            <div class="card clickable" onclick="openGallery('analytics')">
+                <img src="analytics_dashboard.png" class="project-thumb" alt="BI Analytics Dashboard">
+                <h3>📈 Enterprise BI &amp; Analytics Dashboard</h3>
+                <p>Real-time visual BI dashboard built with Python (FastAPI) APIs, multi-branch filtering, RBAC settings, and responsive JS/HTML visualizations.</p>
+                <small style="color:var(--primary); font-weight:bold;">View Screenshots →</small>
+                <div class="tech-stack-footer">
+                    <span class="tech-pill alt">Python</span>
+                    <span class="tech-pill alt">FastAPI</span>
+                    <span class="tech-pill alt">REST API</span>
+                    <span class="tech-pill alt">JS / HTML</span>
+                </div>
             </div>
 
-            <div class="card">
-                <h3>⚡ Offline-First Architecture</h3>
-                <p>Resilient applications that continue to function during internet outages and securely auto-sync the moment you reconnect.</p>
+            <!-- Project 3: Real Blurred Screenshots -->
+            <div class="card clickable" onclick="openGallery('pos')">
+                <img src="pos_kudu.png" class="project-thumb" alt="Self-Service Kiosk POS">
+                <h3>🖥️ Self-Service Kiosk &amp; Retail POS</h3>
+                <p>Unified Kiosk POS ecosystem built with Flutter. Orchestrates real-time inventory, billing, and order confirmation using a resilient MSSQL Cloud &amp; SQLite local architecture.</p>
+                <small style="color:var(--primary); font-weight:bold;">View Screenshots →</small>
+                <div class="tech-stack-footer">
+                    <span class="tech-pill">Flutter</span>
+                    <span class="tech-pill">C# .NET Core</span>
+                    <span class="tech-pill">MSSQL</span>
+                    <span class="tech-pill">SQLite</span>
+                </div>
             </div>
-            
-            <div class="card">
-                <h3>🤖 Workflow Automation</h3>
-                <p>Eliminate human error by replacing manual data entry with fully automated digital processes and custom API pipelines.</p>
+
+            <!-- Project 4: Real Blurred Screenshots -->
+            <div class="card clickable" onclick="openGallery('gym')">
+                <img src="gym_flex.png" class="project-thumb" alt="Gym Management ERP">
+                <h3>🏋️ Multi-Branch Operations &amp; ERP</h3>
+                <p>Enterprise platform for gym chains featuring Flutter-based mobile interfaces with an MSSQL backend for scheduling, member portals, and billing.</p>
+                <small style="color:var(--primary); font-weight:bold;">View Screenshots →</small>
+                <div class="tech-stack-footer">
+                    <span class="tech-pill">Flutter</span>
+                    <span class="tech-pill">MSSQL</span>
+                    <span class="tech-pill">REST API</span>
+                </div>
+            </div>
+
+            <!-- Project 5: Retail & E-Commerce (In Active Development) -->
+            <div class="card clickable" onclick="openCase('ecommerce')">
+                <div class="nda-arch-box">
+                    <span class="nda-badge dev">In Active Development • Retail</span>
+                    <div class="nda-flow">
+                        Retail Web &amp; Flutter App (EN/AR RTL)<br>
+                        &nbsp;&nbsp;↳ REST / GraphQL Commerce APIs<br>
+                        &nbsp;&nbsp;↳ Catalog Variants, Cart &amp; Checkout<br>
+                        &nbsp;&nbsp;↳ KNET / Payment &amp; Inventory Sync
+                    </div>
+                </div>
+                <h3>🛍️ Retail &amp; E-Commerce Platform (In Progress)</h3>
+                <p>Currently architecting and developing a multi-channel retail &amp; e-commerce solution—covering bilingual EN/AR (RTL) shopping flows, variant/inventory modeling, checkout, and payment/ERP sync.</p>
+                <small style="color:var(--primary); font-weight:bold;">View Architecture &amp; Modules in Progress →</small>
+                <div class="tech-stack-footer">
+                    <span class="tech-pill">Flutter</span>
+                    <span class="tech-pill">Python / .NET APIs</span>
+                    <span class="tech-pill">REST &amp; GraphQL</span>
+                    <span class="tech-pill">SQL &amp; NoSQL</span>
+                </div>
+            </div>
+
+            <!-- Project 6: NDA Case Study (Mobile CRM & Offline Sync) -->
+            <div class="card clickable" onclick="openCase('mobile_sync')">
+                <div class="nda-arch-box">
+                    <span class="nda-badge">NDA Case Study • Cross-Platform</span>
+                    <div class="nda-flow">
+                        Mobile Client (Kotlin / React Native)<br>
+                        &nbsp;&nbsp;↳ Local SQLite / Offline Queue<br>
+                        &nbsp;&nbsp;↳ Node.js / .NET API Sync Service<br>
+                        &nbsp;&nbsp;↳ CRM, Push Alerts &amp; Reconciliation
+                    </div>
+                </div>
+                <h3>🤝 Field CRM &amp; Offline Sync</h3>
+                <p>Resilient mobile CRM and synchronization modules enabling field teams to capture orders and auto-sync securely with relational &amp; NoSQL backends once connectivity is restored.</p>
+                <small style="color:var(--primary); font-weight:bold;">View Architecture &amp; Scope →</small>
+                <div class="tech-stack-footer">
+                    <span class="tech-pill alt">Kotlin / React Native</span>
+                    <span class="tech-pill alt">Node.js (Select)</span>
+                    <span class="tech-pill alt">SQLite / NoSQL</span>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- PROCESS TIMELINE -->
+    <!-- ENGINEERING & OPERATIONAL CAPABILITIES -->
     <section>
-        <h2 style="text-align: center; display: block;">🛠️ Development Lifecycle</h2>
+        <h2>⚙️ Engineering, Operations &amp; Delivery Capabilities</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>🌐 E-Commerce &amp; Bilingual RTL</h3>
+                <p>Responsive, mobile-first storefronts supporting Arabic/English (RTL/LTR), multi-currency pricing, product variants, promotions, technical SEO, and fast checkout flows.</p>
+            </div>
+            <div class="card">
+                <h3>📲 App Store &amp; Play Store Lifecycle</h3>
+                <p>End-to-end iOS &amp; Android publishing, provisioning/signing, store compliance, release rollouts, push notifications, and cross-device stability monitoring.</p>
+            </div>
+            <div class="card">
+                <h3>💳 Payment Gateways &amp; Reconciliation</h3>
+                <p>KNET, Visa, Mastercard, and Apple Pay integrations—handling webhooks, refunds, order status updates, bank/vendor coordination, and API migrations.</p>
+            </div>
+            <div class="card">
+                <h3>🔄 ERP, POS, Warehouse &amp; Logistics</h3>
+                <p>Bi-directional data synchronization across retail POS, ERP, warehouse inventory, CRM platforms, and third-party courier/delivery APIs.</p>
+            </div>
+            <div class="card">
+                <h3>🛡️ DevOps, Security &amp; Peak Uptime</h3>
+                <p>Dev/Testing/Staging/Prod isolation, Git version control, CI/CD &amp; rollbacks, RBAC authentication, backups/recovery, and payment/data security.</p>
+            </div>
+            <div class="card">
+                <h3>📋 QA, UAT &amp; Technical Governance</h3>
+                <p>Functional/integration testing, UAT with business teams, root-cause debugging, API/DB/architecture documentation, and company-owned repository governance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DELIVERY LIFECYCLE -->
+    <section>
+        <h2 style="text-align: center; display: block;">🛠️ Development &amp; Release Lifecycle</h2>
         <div class="process-container">
-            <div class="process-step"><span>1</span> Free Consultation</div>
-            <div class="process-step"><span>2</span> Architecture Design</div>
-            <div class="process-step"><span>3</span> Agile Development</div>
-            <div class="process-step"><span>4</span> Rigorous QA</div>
-            <div class="process-step"><span>5</span> Staff Training</div>
-            <div class="process-step"><span>6</span> Lifetime Support</div>
+            <div class="process-step"><span>1</span> Requirement &amp; Architecture</div>
+            <div class="process-step"><span>2</span> API &amp; DB Modeling</div>
+            <div class="process-step"><span>3</span> Agile Implementation</div>
+            <div class="process-step"><span>4</span> QA, Security &amp; UAT</div>
+            <div class="process-step"><span>5</span> CI/CD Staging → Prod</div>
+            <div class="process-step"><span>6</span> Docs &amp; Post-Launch SLA</div>
         </div>
     </section>
 
-    <!-- CONTACT SECTION (FORMSUBMIT PRESERVED) -->
+    <!-- CONTACT SECTION -->
     <section id="contact" class="contact-wrapper">
         <div class="contact-info">
-            <h2>✉️ Let's Scale Your Business</h2>
+            <h2>✉️ Contact Details</h2>
             <div class="contact-detail" style="display:flex; align-items:center; gap:12px; margin-bottom:15px;"><i class="fa-solid fa-location-dot" style="color:var(--primary);"></i> <span>Al Salmiya, Kuwait</span></div>
             <div class="contact-detail" style="display:flex; align-items:center; gap:12px; margin-bottom:15px;"><i class="fa-solid fa-envelope" style="color:var(--primary);"></i> <span>rohignanasekar@gmail.com</span></div>
             <div class="contact-detail" style="display:flex; align-items:center; gap:12px;"><i class="fa-brands fa-whatsapp" style="color:var(--primary);"></i> <span>+91 76675 87612 | +965 98929839</span></div>
@@ -572,12 +669,12 @@
         <div class="contact-form">
             <form action="https://formsubmit.co/rohignanasekar@gmail.com" method="POST">
                 <input type="hidden" name="_captcha" value="true">
-                <input type="hidden" name="_subject" value="New Business Lead from Portfolio!">
-                <div style="display:flex; gap:15px;">
+                <input type="hidden" name="_subject" value="New Portfolio Inquiry">
+                <div class="form-row">
                     <input type="text" name="name" placeholder="Name" required>
-                    <input type="text" name="phone" placeholder="WhatsApp Number" required>
+                    <input type="text" name="phone" placeholder="Phone / WhatsApp Number" required>
                 </div>
-                <textarea name="message" placeholder="Brief details about your business shop or requirement..." rows="4" required></textarea>
+                <textarea name="message" placeholder="Message regarding role, technical interview, or project inquiry..." rows="4" required></textarea>
                 <button type="submit">Send Message</button>
             </form>
         </div>
@@ -585,16 +682,31 @@
 </div>
 
 <footer>
-    © 2026 Rohini Gnanasekar. Engineered for Growth.
+    © 2026 Rohini Gnanasekar • Senior Full-Stack &amp; Mobile Software Engineer
 </footer>
 
-<!-- CAROUSEL MODAL SYSTEM -->
-<div id="gallery-modal">
+<!-- SCREENSHOT CAROUSEL MODAL -->
+<div id="gallery-modal" onclick="if(event.target===this) closeGallery()">
     <button onclick="closeGallery()" style="position:absolute; top:20px; right:25px; background:none; border:none; color:white; font-size:45px; cursor:pointer; z-index:1001;">&times;</button>
     <div class="modal-content">
         <button class="nav-btn" onclick="prevImg()"><i class="fas fa-chevron-left"></i></button>
         <div id="carousel-box" style="flex:1; display:flex; justify-content:center; align-items:center;"></div>
         <button class="nav-btn" onclick="nextImg()"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <p id="carousel-caption" style="color:#e2e8f0; margin-top:16px; font-size:14px; font-weight:600; text-align:center; max-width:800px;"></p>
+</div>
+
+<!-- ARCHITECTURE / CASE STUDY MODAL -->
+<div id="case-modal" onclick="if(event.target===this) closeCase()">
+    <div class="case-box">
+        <div style="display:flex; justify-content:space-between; align-items:start; gap:12px;">
+            <h3 id="case-title"></h3>
+            <button onclick="closeCase()" style="background:none; border:none; font-size:28px; cursor:pointer; color:#64748b; line-height:1;">&times;</button>
+        </div>
+        <p id="case-summary" style="color:#475569; font-size:14px; margin-bottom:12px;"></p>
+        <strong style="font-size:12px; color:#6366f1; text-transform:uppercase; letter-spacing:0.5px;">Key Modules &amp; Responsibilities</strong>
+        <ul id="case-points"></ul>
+        <div id="case-tags" class="tech-stack-footer"></div>
     </div>
 </div>
 
@@ -605,12 +717,51 @@
 
 <script>
     const images = {
-        'payment': ['payment_manual.png'],
-        'analytics': ['analytics_dashboard.png', 'analytics_filter.png', 'analytics_settings.png'],
-        'pos': ['pos_kudu.png', 'pos_order_success.png'],
-        'gym': ['gym_flex.png', 'gym_menu.png', 'gym_list.png', 'gym_menu1.png']
+        'payment': [
+            { src: 'payment_manual.png', caption: 'Native Android SDK integration for KNET / Visa EMV terminals into Flutter POS' }
+        ],
+        'analytics': [
+            { src: 'analytics_dashboard.png', caption: 'Python (FastAPI) BI Dashboard — Regional sales aggregation & KPIs' },
+            { src: 'analytics_filter.png', caption: 'Dynamic filtering across branches, dates, and channels' },
+            { src: 'analytics_settings.png', caption: 'Role-based access & configuration settings' }
+        ],
+        'pos': [
+            { src: 'pos_kudu.png', caption: 'Flutter Self-Service Kiosk & POS — Hybrid MSSQL Cloud + SQLite local sync' },
+            { src: 'pos_order_success.png', caption: 'Real-time order confirmation, billing & inventory update' }
+        ],
+        'gym': [
+            { src: 'gym_flex.png', caption: 'Enterprise Gym Management ERP — Flutter interfaces & MSSQL backend' },
+            { src: 'gym_menu.png', caption: 'Member & staff navigation modules' },
+            { src: 'gym_list.png', caption: 'Operational records, billing & scheduling lists' },
+            { src: 'gym_menu1.png', caption: 'Branch-level operational controls' }
+        ]
     };
-    
+
+    const cases = {
+        'ecommerce': {
+            title: '🛍️ Retail & E-Commerce Platform (In Active Development)',
+            summary: 'Ongoing development project building a unified retail & e-commerce architecture—not yet launched to production, currently under active engineering and module integration.',
+            points: [
+                'Architecting bilingual English/Arabic (RTL) mobile-first UI flows for product listings, variants (size/color), search/filtering, wish lists, and cart.',
+                'Designing backend APIs and data models for inventory availability, promotions, order lifecycle, returns/exchanges, and notifications.',
+                'Implementing payment gateway workflows (KNET / card checkout & status handling) and synchronizing stock logic with retail POS/ERP structures.',
+                'Setting up modular API documentation, environment separation (Dev/Staging), and automated testing workflows.'
+            ],
+            tags: ['In Active Development', 'Flutter', 'FastAPI / .NET', 'REST & GraphQL', 'SQL & NoSQL']
+        },
+        'mobile_sync': {
+            title: '🤝 Field CRM & Offline Sync (NDA Case Study)',
+            summary: 'Resilient mobile applications and backend synchronization services designed for field operations and intermittent connectivity.',
+            points: [
+                'Engineered offline-first local storage (SQLite) with automated conflict-safe cloud sync upon network recovery.',
+                'Contributed to cross-platform mobile and API modules using React Native and Node.js alongside core Kotlin/Flutter/.NET services.',
+                'Implemented secure token authentication, push notifications, and automated audit/sync logging.',
+                'Performed UAT, root-cause debugging, and maintained API integration documentation.'
+            ],
+            tags: ['Kotlin', 'React Native (Select)', 'Node.js (Select)', 'SQLite', 'NoSQL / REST']
+        }
+    };
+
     let currentSet = [];
     let idx = 0;
 
@@ -618,23 +769,53 @@
         currentSet = images[key];
         idx = 0;
         const box = document.getElementById('carousel-box');
-        box.innerHTML = currentSet.map((s, i) => `<img src="${s}" class="carousel-img ${i===0?'active':''}" alt="screenshot">`).join('');
+        box.innerHTML = currentSet.map((item, i) =>
+            `<img src="${item.src}" class="carousel-img ${i === 0 ? 'active' : ''}" alt="${item.caption}">`
+        ).join('');
+        document.getElementById('carousel-caption').textContent = currentSet[0].caption;
         document.getElementById('gallery-modal').style.display = 'flex';
-        document.body.style.overflow = 'hidden'; 
+        document.body.style.overflow = 'hidden';
     }
 
-    function closeGallery() { 
-        document.getElementById('gallery-modal').style.display = 'none'; 
-        document.body.style.overflow = 'auto'; 
+    function closeGallery() {
+        document.getElementById('gallery-modal').style.display = 'none';
+        document.body.style.overflow = 'auto';
     }
-    
-    function nextImg() { idx = (idx+1)%currentSet.length; update(); }
-    function prevImg() { idx = (idx-1+currentSet.length)%currentSet.length; update(); }
-    
+
+    function nextImg() { idx = (idx + 1) % currentSet.length; update(); }
+    function prevImg() { idx = (idx - 1 + currentSet.length) % currentSet.length; update(); }
+
     function update() {
         const imgs = document.querySelectorAll('.carousel-img');
         imgs.forEach((img, i) => img.classList.toggle('active', i === idx));
+        document.getElementById('carousel-caption').textContent = currentSet[idx].caption;
     }
+
+    function openCase(key) {
+        const data = cases[key];
+        document.getElementById('case-title').textContent = data.title;
+        document.getElementById('case-summary').textContent = data.summary;
+        document.getElementById('case-points').innerHTML = data.points.map(p => `<li>${p}</li>`).join('');
+        document.getElementById('case-tags').innerHTML = data.tags.map(t => `<span class="tech-pill">${t}</span>`).join('');
+        document.getElementById('case-modal').style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeCase() {
+        document.getElementById('case-modal').style.display = 'none';
+        document.body.style.overflow = 'auto';
+    }
+
+    document.addEventListener('keydown', (e) => {
+        if (document.getElementById('gallery-modal').style.display === 'flex') {
+            if (e.key === 'Escape') closeGallery();
+            if (e.key === 'ArrowRight') nextImg();
+            if (e.key === 'ArrowLeft') prevImg();
+        }
+        if (document.getElementById('case-modal').style.display === 'flex' && e.key === 'Escape') {
+            closeCase();
+        }
+    });
 </script>
 
 </body>
